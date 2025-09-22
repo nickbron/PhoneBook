@@ -1,5 +1,6 @@
 import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
+import MyPhoneBook from "~/myPhoneBook/myPhoneBook";
+import { Container } from "@mui/material";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -9,5 +10,17 @@ export function meta({}: Route.MetaArgs) {
 }
 
 export default function Home() {
-  return <Welcome />;
+  return (
+    <>
+      <Container
+        maxWidth="sm"
+        sx={{
+          height: "80vh",
+          marginTop: "48px",
+        }}
+      >
+        <MyPhoneBook />
+      </Container>
+    </>
+  );
 }
