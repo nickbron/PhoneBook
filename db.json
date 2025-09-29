@@ -1,0 +1,129 @@
+{
+  "contacts": [
+    {
+      "id": "5",
+      "name": "Charlie Davis",
+      "phone": "333-222-1111"
+    },
+    {
+      "id": "6",
+      "name": "Eve Wilson",
+      "phone": "777-888-9999"
+    },
+    {
+      "id": "8",
+      "name": "Grace Lee",
+      "phone": "444-333-2222"
+    },
+    {
+      "id": "9",
+      "name": "Hank Green",
+      "phone": "666-777-8888"
+    },
+    {
+      "id": "10",
+      "name": "Ivy White",
+      "phone": "999-000-1111"
+    },
+    {
+      "id": "11",
+      "name": "Jack Black",
+      "phone": "222-333-4444"
+    },
+    {
+      "id": "12",
+      "name": "Kathy Young",
+      "phone": "555-666-7777"
+    },
+    {
+      "id": "13",
+      "name": "Larry King",
+      "phone": "888-999-0000"
+    },
+    {
+      "id": "14",
+      "name": "Mona Scott",
+      "phone": "111-444-7777"
+    },
+    {
+      "id": "15",
+      "name": "Nina Adams",
+      "phone": "222-555-8888"
+    },
+    {
+      "id": "16",
+      "name": "Oscar Perez",
+      "phone": "333-666-9999"
+    },
+    {
+      "id": "17",
+      "name": "Paula Turner",
+      "phone": "444-777-0000"
+    },
+    {
+      "id": "18",
+      "name": "Quinn Harris",
+      "phone": "555-888-1111"
+    },
+    {
+      "id": "19",
+      "name": "Rita Clark",
+      "phone": "666-999-2222"
+    },
+    {
+      "id": "20",
+      "name": "Sam Walker",
+      "phone": "777-000-3333"
+    },
+    {
+      "id": "21",
+      "name": "Tina Hall",
+      "phone": "888-111-4444"
+    },
+    {
+      "id": "22",
+      "name": "Uma Allen",
+      "phone": "999-222-5555"
+    },
+    {
+      "id": "23",
+      "name": "Vince Wright",
+      "phone": "000-333-6666"
+    },
+    {
+      "id": "24",
+      "name": "Wendy Lopez",
+      "phone": "111-555-7777"
+    },
+    {
+      "id": "26",
+      "name": "Yara Scott",
+      "phone": "333-777-9999"
+    },
+    {
+      "id": "27",
+      "name": "Zack Green",
+      "phone": "444-888-0000"
+    },
+    {
+      "id": "73bdbf8b-3c15-4750-8d5e-cf82b8ebe702",
+      "name": "Nick Bal",
+      "phone": "+380997100948"
+    },
+    {
+      "id": "4605df9b-3708-412b-880c-b5ebda90d607",
+      "name": "Nickolas Def",
+      "phone": "+380957560948"
+    },
+    {
+      "id": "8079a86b-d92c-4a8f-b0d5-dcebb9f20d74",
+      "name": "Elena Conchenziana",
+      "phone": "+380974568921"
+    },
+    {
+      "id": "2c479093-9057-4d6a-a3de-b25b299729f3",
+      "name": "Crazy Fedor",
+      "phone": "+3806699966632"
+    }
+  ]
+}

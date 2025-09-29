@@ -1,6 +1,7 @@
 import { Typography } from "@mui/material";
 import ContactForm from "./contactForm";
 import ContactSearch from "./contactSearch";
+import ContactList from "./contactList";
 
 export default function MyPhoneBook() {
   return (
@@ -16,6 +17,7 @@ export default function MyPhoneBook() {
       </Typography>
       <ContactForm />
       <ContactSearch />
+      <ContactList />
     </>
   );
 }
