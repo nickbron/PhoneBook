@@ -1,11 +1,7 @@
 import { createSlice, type PayloadAction } from "@reduxjs/toolkit";
+import type { IContact } from "~/models";
 
-interface IcontactFormState {
-  name: string;
-  phone: string;
-}
-
-const initialState: IcontactFormState = {
+const initialState: IContact = {
   name: "",
   phone: "",
 };

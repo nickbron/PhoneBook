@@ -46,11 +46,6 @@
       "phone": "111-444-7777"
     },
     {
-      "id": "15",
-      "name": "Nina Adams",
-      "phone": "222-555-8888"
-    },
-    {
       "id": "16",
       "name": "Oscar Perez",
       "phone": "333-666-9999"
@@ -124,6 +119,11 @@
       "id": "2c479093-9057-4d6a-a3de-b25b299729f3",
       "name": "Crazy Fedor",
       "phone": "+3806699966632"
+    },
+    {
+      "id": "68060f0e-1ecb-4074-b114-f62f6b066e7b",
+      "name": "Alena Wog",
+      "phone": "+380674858526"
     }
   ]
 }
